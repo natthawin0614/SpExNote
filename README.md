@@ -2,9 +2,6 @@
 
 **Intelligent Chip-based Lecture Recording System with SpEx+ Speaker Extraction and RAG-Enhanced Automated Summarization for Medical Physics Education**
 
-> Natthawin Tamprasert (67050168) · Passakon Panchalal (67050441)  
-> IoT & Information Engineering, KMITL
-
 ---
 
 ## Overview
