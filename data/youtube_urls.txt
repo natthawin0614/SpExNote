@@ -1,0 +1,28 @@
+urls = [
+    "https://youtu.be/6Wm9hIPtj4g",  
+    "https://youtu.be/rPrYk6q_5ds",  
+    "https://youtu.be/JUTubGR6wI8",  
+    "https://youtu.be/vA9qhaNROZo",  
+    "https://youtu.be/JkqNOKB35Mw",
+    "https://youtu.be/imXYv2zLyQc",
+    "https://youtu.be/pq5TuDEc2Sg",
+    "https://youtu.be/QnL47U3pOlM",
+    "https://youtu.be/ozh83CKFwPI",
+    "https://youtu.be/0W8EE1e9DD4",
+    "https://youtu.be/--srqucVg0U",
+    "https://youtu.be/mPpEty3ZbRE",
+    "https://youtu.be/5CUtGE2ukDo",
+    "https://youtu.be/fy4_YeHuhTw",
+    "https://youtu.be/lplIK6Vx424",
+
+
+    "https://youtu.be/pHapF1zNwRo",  
+
+    "https://youtu.be/3yL7J_PQJuM",  
+    "https://youtu.be/olyNTL7iHLU",  
+    "https://youtu.be/6c8Gdh1pnHs",
+    "https://youtu.be/JhsMq8cy8lE",
+    "https://youtu.be/odDBItsvNrg",
+    "https://youtu.be/52XDWJsQ0qo",
+    "https://youtu.be/4lYmxFk-ApA"
+]
